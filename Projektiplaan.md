@@ -1,4 +1,5 @@
 ### Lihtsad võtted (1p/võte):
+
 Andmete salvestamine andmebaasi
 Andmebaasi andmete esitamine (sh. JOIN lause)
 Agregeeritud andmete esitamine
@@ -9,7 +10,9 @@ AJAX viited (bookmarks)
 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
 Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)
+
 ### Keskmise keerukusega võtted (3p/võte):
+
 Andmete surumine (st. data push)
 Pangalingi kasutamine
 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) ???
@@ -20,7 +23,9 @@ XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nime
 mitmekeelne kasutajaliides
 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) ???
 Prototüüp (tähtajaline, 1. etapp)
+
 ### Keerukamad võtted (6p/võte)
+
 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)
 Automaattestid (tähtajaline, 6. etapp)
 Jõudlustestid (tähtajaline, 6. etapp)
