@@ -1,33 +1,32 @@
 ### Lihtsad võtted (1p/võte):
 
-* Andmete salvestamine andmebaasi ---3 ---1,2
-* Andmebaasi andmete esitamine (sh. JOIN lause)
-3		1,2
-* Agregeeritud andmete esitamine	4		1
-* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust)	5		0,8
-* Leheosade hilisem laadimine	5		0,8
-* AJAX viited (bookmarks)	5		0,8
-* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)	5		0,8
-* Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)	1		1,6
+* Andmete salvestamine andmebaasi _nädal 3_ plaanitavad maksimumpunktid 1,2
+* Andmebaasi andmete esitamine (sh. JOIN lause) _nädal 3_ plaanitavad maksimumpunktid 1,2
+* Agregeeritud andmete esitamine	_nädal 4_		1
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust)	_nädal 5_ plaanitavad maksimumpunktid 0,8
+* Leheosade hilisem laadimine	_nädal 5_ plaanitavad maksimumpunktid 0,8
+* AJAX viited (bookmarks)	_nädal 5_ plaanitavad maksimumpunktid 0,8
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)	_nädal 5_ plaanitavad maksimumpunktid 0,8
+* Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)	_nädal 1_ plaanitavad maksimumpunktid 1,6
 
 ### Keskmise keerukusega võtted (3p/võte):
 
-* Andmete surumine (st. data push)	4		3
-* Pangalingi kasutamine	4		3
-* AJAX kasutamine	3		3,6
-* XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)	3		3,6
-* mitmekeelne kasutajaliides	3		3,6
-* Autoriseerimine	3		3,6
-* Prototüüp (tähtajaline, 1. etapp)	1		4,8
+* Andmete surumine (st. data push)	_nädal 4_ plaanitavad maksimumpunktid 3
+* Pangalingi kasutamine	_nädal 4_ plaanitavad maksimumpunktid 3
+* AJAX kasutamine	_nädal 3_ plaanitavad maksimumpunktid 3,6
+* XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)	_nädal 3_ plaanitavad maksimumpunktid 3,6
+* mitmekeelne kasutajaliides	_nädal 3_ plaanitavad maksimumpunktid 3,6
+* Autoriseerimine	_nädal 3_ plaanitavad maksimumpunktid 3,6
+* Prototüüp (tähtajaline, 1. etapp)	_nädal 1_ plaanitavad maksimumpunktid 4,8
 
 
 ### Keerukamad võtted (6p/võte)
 
-* Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)	6		6
-* Automaattestid (tähtajaline, 6. etapp)	6		6
-* Jõudlustestid (tähtajaline, 6. etapp)	6		6
-* Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)	2		6
-* Projektiplaan (tähtajaline, 2. etapp)	2		6
+* Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)	_nädal 6_ plaanitavad maksimumpunktid 6
+* Automaattestid (tähtajaline, 6. etapp)	_nädal 6_ plaanitavad maksimumpunktid 6
+* Jõudlustestid (tähtajaline, 6. etapp)	_nädal 6_ plaanitavad maksimumpunktid 6
+* Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)	_nädal 2_ plaanitavad maksimumpunktid 6
+* Projektiplaan (tähtajaline, 2. etapp)	_nädal 2_ plaanitavad maksimumpunktid 6
 
 Funktsionaalsus (kokku 5p)
 Funktsionaalsusest realiseeritud järgmine 20% (punktid ei kahane ajas)
