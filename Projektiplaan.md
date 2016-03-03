@@ -40,4 +40,4 @@ HTML, XML, CSS, PHP, JS, GoLang, MySQL, Bootstrap
 
 Martin: kujundus, töötab pigem alguses
 Stenno: serveripoolne loogika, nõus panustama ropult aega, „juhul kui ei tule jama, alati võib juhtuda“...
-Kristjan: mitmelt poolt midagi proovida ja jooksvalt vaadata, mida vaja teha. Meeskondlik ettevõtmine, juht puudub.
+Kristjan: mitmelt poolt midagi proovida ja jooksvalt vaadata, mida vaja teha. Meeskondlik ettevõtmine, juht puudub. Kõik teevad töö kodus, kokkusaamine vastavalt vajadusele.
