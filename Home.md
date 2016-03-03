@@ -1,3 +1,3 @@
 eTeateri leht
 
-Projekti plaan on >> siin.
+Projekti plaan on leitav [siit](https://github.com/stenno12/eteater/wiki/Projektiplaan).
