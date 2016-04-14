@@ -1,3 +1,14 @@
+### Funktsionaalsed nõuded
+Peab saama:
+
+* Vaadata tulevasi seansse
+* Vaadata seansside ajalugu
+* Vaadata filmide kirjeldusi
+* Osta pileteid seanssidele
+* Vaadata oma ostetud piletite numbreid ja seansiaegu
+* Kasutada mobiililt
+
+
 ### Lihtsad võtted (1p/võte):
 
 * **Andmete salvestamine andmebaasi** _nädal 3_ plaanitavad maksimumpunktid 1,2
