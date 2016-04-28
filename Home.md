@@ -1,6 +1,6 @@
 eTeateri leht
 
-Leht on leitav [siit](http://eteater2.azurewebsites.net/stest)
+Leht on leitav [siit](http://eteater2.azurewebsites.net/front-end)
 
 Projekti plaan on leitav [siit](https://github.com/stenno12/eteater/wiki/Projektiplaan).
 
